@@ -1,9 +1,9 @@
 # Julián Guzmán Rojano
-**Estudiante de Ingeniería en Computación (CUCEI · UdeG) — busco becaría remota en tecnología**
+**Estudiante de Ingeniería en Computación (CUCEI · UdeG) · Desarrollo de software por proyectos en Droven**
 
 Guadalajara, México · Horario: tarde / flexible · LinkedIn: https://www.linkedin.com/in/juliangzr/
 
-Me enfoco en resolver problemas con lógica, matemáticas y software. Estoy construyendo experiencia práctica mientras estudio; no vendo dominio que aún no tengo.
+Me enfoco en resolver problemas con lógica, matemáticas y software. Trabajo en Droven por proyectos mientras estudio Ingeniería en Computación en el CUCEI de la Universidad de Guadalajara.
 
 ## Proyectos
 
@@ -25,11 +25,10 @@ Recomendación/clasificación de películas con listas, reglas, recursividad e i
 - [Fibonacci-c](https://github.com/JulianGuzmanRojano/Fibonacci-c): calculadora de Fibonacci.
 - Qué demuestran: base de programación y pensamiento algorítmico con funciones y resolución de problemas.
 
-## Habilidades (nivel honesto)
-- **Sólido en fundamentos:** C, SWI-Prolog
-- **Intermedio:** Python
-- **Básico / en aprendizaje:** JavaScript, TypeScript, Node.js, SQL, bases de datos, HTML, C++, backend y frontend
+## Habilidades
+- **Lenguajes:** C, Python, SWI-Prolog, JavaScript, TypeScript, SQL, JSON
+- **Desarrollo web:** backend, frontend, Node.js, Next.js
 - **Herramientas:** Git/GitHub, VS Code, Excel, APIs, herramientas de IA para programar
 
 ## Qué busco
-Primera experiencia profesional en tecnología, remota y compatible con la universidad: desarrollo, automatización, datos o soporte técnico con código. Aporto lógica, matemáticas, autoaprendizaje y constancia; a cambio quiero código real, revisión y mentores.
+Oportunidades remotas en tecnología compatibles con la universidad: desarrollo, automatización o datos. Aporto lógica, matemáticas, autoaprendizaje y constancia.
